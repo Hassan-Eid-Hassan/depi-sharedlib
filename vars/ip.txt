@@ -1,0 +1,1 @@
+This function to get the server ip for any usage.
